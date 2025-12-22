@@ -61,7 +61,7 @@ export async function createLostItem(itemData: any) {
       {
         ...itemData,
         user_id: user.id,
-        status: "lost", // ✅ ensure status is set
+        status: "active", // ✅ ensure status is set
       },
     ])
     .select()

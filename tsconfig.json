@@ -17,6 +17,8 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
+    "types": ["react", "react-dom"],
+    "forceConsistentCasingInFileNames": true,
     "plugins": [
       {
         "name": "next"
